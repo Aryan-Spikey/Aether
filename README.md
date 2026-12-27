@@ -82,3 +82,4 @@ Aether is proprietary software. This folder contains the compiled application, d
 | A provider page changed and replies stop | Provider websites update frequently; check for a newer Aether release. |
 
 Copyright © 2026 Aether. All rights reserved.
+Also, I am NOT Affiliated with any of these AI's.
